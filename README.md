@@ -39,7 +39,7 @@ chest-xray-classifier/
 
 ---
 
-## 📦 Dataset
+## Dataset
 
 **Chest X-Ray Images (Pneumonia)** — Paul Mooney, Kaggle  
 🔗 https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia
@@ -54,7 +54,7 @@ The dataset contains front-view chest X-ray images labeled as **NORMAL** or **PN
 
 ---
 
-## ⚙️ Environment Setup
+## Environment Setup
 
 ### 1. Clone the repository
 
@@ -81,12 +81,12 @@ venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-> ✅ GPU recommended. CUDA-capable GPU will be auto-detected.  
+> GPU recommended. CUDA-capable GPU will be auto-detected.  
 > CPU training is supported but slower (~2–3× longer per epoch).
 
 ---
 
-## 🔑 Kaggle API Setup
+## Kaggle API Setup
 
 You need a free Kaggle account to download the dataset.
 
@@ -108,7 +108,7 @@ move %USERPROFILE%\Downloads\kaggle.json %USERPROFILE%\.kaggle\kaggle.json
 
 ---
 
-## 🚀 Running the Project
+## Running the Project
 
 ### Step 1 — Download the dataset
 
@@ -185,7 +185,7 @@ Each prediction generates a **Grad-CAM overlay** image showing which regions of 
 
 ---
 
-## 🧠 Model Architecture
+## Model Architecture
 
 ```
 ResNet-50 (pretrained ImageNet)
@@ -202,7 +202,7 @@ ResNet-50 (pretrained ImageNet)
 
 ---
 
-## 📊 Expected Results
+## Expected Results
 
 | Metric              | Value  |
 |---------------------|--------|
@@ -216,7 +216,7 @@ ResNet-50 (pretrained ImageNet)
 *Results vary slightly by hardware and random seed.*
 
 ---
-## 📉 Confusion Matrix
+## Confusion Matrix
 
 |                       | Pred NORMAL | Pred PNEUMONIA |
 |-----------------------|------------|----------------|
@@ -225,7 +225,7 @@ ResNet-50 (pretrained ImageNet)
 
 ---
 
-## 🔍 Observations
+## Observations
 
 - Strong performance on Pneumonia detection (**Recall: 0.93**)
 - Slight misclassification of NORMAL cases due to dataset imbalance
@@ -236,7 +236,7 @@ ResNet-50 (pretrained ImageNet)
 
 
 
-## 🗂️ Output Files
+## Output Files
 
 After a full run, `outputs/` contains:
 
@@ -253,7 +253,7 @@ After a full run, `outputs/` contains:
 
 ---
 
-## 🔬 Key Concepts Demonstrated
+## Key Concepts Demonstrated
 
 - **Transfer Learning** — pretrained ResNet-50 adapted to medical imaging
 - **Fine-Tuning Strategy** — staged unfreezing (head → full)
@@ -265,7 +265,7 @@ After a full run, `outputs/` contains:
 
 ---
 
-## 🛠️ Troubleshooting
+## Troubleshooting
 
 **`ModuleNotFoundError: No module named 'kaggle'`**
 ```bash
@@ -287,7 +287,7 @@ If your download extracted differently, rename folders to match.
 
 ---
 
-## 📄 License
+## License
 
 This project is for educational purposes. The dataset is licensed under  
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) by Paul Mooney / Kaggle.
